@@ -43,7 +43,7 @@ order_weight: 5
 ---
 
 ## Biography
-
+Pei Deng is a Research Assistant at the Sustainable Urban Development Laboratory, NUS Suzhou Research Institute. She holds a Master of Landscape Architecture degree from Northwest A&F University. Her research focuses on the built environment and human health, outdoor thermal comfort, urban microclimate, and environmental exposure on human psycho-physiological responses. She has published multiple papers in international peer-reviewed journals, including Sustainable Cities and Society, Building and Environment, and Urban Climate.
 
 ## Research Directions
-outdoor thermal comfort; urban microclimate; built environment and health
+built environment and human health; outdoor thermal comfort; urban microclimate
