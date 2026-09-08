@@ -7,7 +7,7 @@ user_groups:
  
 
 # Role/position
-role:  Visiting PhD Student
+role: PhD Student
 # role:  Assistant professor, SmartScape Design Lab; Department of Architecture, National University of Singapore
 
 
@@ -38,7 +38,7 @@ social:
   #   link: https://github.com/g 
        
 
-order_weight: 4
+order_weight: 3
 
 ---
 
