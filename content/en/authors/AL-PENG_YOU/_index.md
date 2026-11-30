@@ -3,11 +3,11 @@
 title: Peng You
 
 user_groups:
-  - Members
+  - Alumni
  
 
 # Role/position
-role:  Research fellow
+role: Alumni
 # role:  Assistant professor, SmartScape Design Lab; Department of Architecture, National University of Singapore
 
 
@@ -38,7 +38,7 @@ social:
   #   link: https://github.com/g 
        
 
-order_weight: 2
+order_weight: 6
 
 ---
 

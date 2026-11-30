@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Wu HaoWei
+title: Wu Haowei
 
 user_groups:
   - Members
